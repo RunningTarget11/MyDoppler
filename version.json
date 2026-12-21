@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "sha": "8358652",
-  "builtAt": "2026-12-21T13:38:13.308Z",
+  "version": "1.5.1",
+  "sha": "6b8a2d3",
+  "builtAt": "2026-12-21T15:11:20.093Z",
   "notes": [
     "Full-screen radar view: muted dark basemap, color strip, playback pill, and a bottom toolbar. Frames preload and cross-fade without blank steps.",
     "A center dot stays on the map, and the place name and forecast follow it after you pan.",
@@ -15,6 +15,7 @@
     "Compact phone layout: slim header, thin legend, and a short playback bar.",
     "Doppler product picker for KBBX and KDAX, including base velocity, storm-relative velocity, hydrometeors, and precipitation.",
     "Update tab to check for a new build and reload when you choose.",
-    "Motion playback: the radar now glides between frames. MyDoppler measures which way the rain is moving and slides it along that path, so storm cells stay sharp instead of fading in and out. Playback runs at a steady pace with no pauses (zoom 5 and closer)."
+    "Motion playback: the radar now glides between frames. MyDoppler measures which way the rain is moving and slides it along that path, so storm cells stay sharp instead of fading in and out. Playback runs at a steady pace with no pauses (zoom 5 and closer).",
+    "Smooth playback at every zoom: motion now runs from zoom 4 in, follows fast storms when zoomed close, and no longer shows straight seams along tile edges when zoomed in. The update banner only appears when a newer version is really available."
   ]
 }
