@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
-  "sha": "37bf045",
-  "builtAt": "2026-12-21T16:01:11.341Z",
+  "version": "1.5.3",
+  "sha": "ea00324",
+  "builtAt": "2026-12-21T16:23:02.317Z",
   "notes": [
     "Full-screen radar view: muted dark basemap, color strip, playback pill, and a bottom toolbar. Frames preload and cross-fade without blank steps.",
     "A center dot stays on the map, and the place name and forecast follow it after you pan.",
@@ -19,6 +19,7 @@
     "Smooth playback at every zoom: motion now runs from zoom 4 in, follows fast storms when zoomed close, and no longer shows straight seams along tile edges when zoomed in. The update banner only appears when a newer version is really available.",
     "Worldwide rain: NASA satellite rain fills in the whole globe when zoomed out, including oceans. Turn it off under Layers.",
     "The radar no longer goes blank while switching between US NEXRAD and the global mosaic as you zoom.",
-    "Warning areas: an eye button next to the alert pill hides or shows the colored outlines, and the Layers switch now really hides them."
+    "Warning areas: an eye button next to the alert pill hides or shows the colored outlines, and the Layers switch now really hides them.",
+    "Worldwide rain is softer and only shows on the zoomed-out globe, so it no longer covers the radar with big blocky color at state level."
   ]
 }
