@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "sha": "89abaa4",
-  "builtAt": "2026-12-22T04:25:47.697Z",
+  "version": "1.6.2",
+  "sha": "d45d628",
+  "builtAt": "2026-12-22T05:31:14.702Z",
   "notes": [
     "Full-screen radar view: muted dark basemap, color strip, playback pill, and a bottom toolbar. Frames preload and cross-fade without blank steps.",
     "A center dot stays on the map, and the place name and forecast follow it after you pan.",
@@ -17,10 +17,8 @@
     "Update tab to check for a new build and reload when you choose.",
     "Motion playback: the radar now glides between frames. MyDoppler measures which way the rain is moving and slides it along that path, so storm cells stay sharp instead of fading in and out. Playback runs at a steady pace with no pauses (zoom 5 and closer).",
     "Smooth playback at every zoom: motion now runs from zoom 4 in, follows fast storms when zoomed close, and no longer shows straight seams along tile edges when zoomed in. The update banner only appears when a newer version is really available.",
-    "Worldwide rain: NASA satellite rain fills in the whole globe when zoomed out, including oceans. Turn it off under Layers.",
     "The radar no longer goes blank while switching between US NEXRAD and the global mosaic as you zoom.",
     "Warning areas: an eye button next to the alert pill hides or shows the colored outlines, and the Layers switch now really hides them.",
-    "Worldwide rain is softer and only shows on the zoomed-out globe, so it no longer covers the radar with big blocky color at state level.",
     "Startup splash is shorter: 3 seconds instead of 7.",
     "Faster loading: more radar tiles are processed at once, more of the loop stays in memory, radar frames are saved between visits, and the app connects to the map and radar servers as it starts.",
     "Future radar now shows the right time. The forecast frames were reading an older model run, so “+15 minutes” could be rain from over an hour ago.",
@@ -31,6 +29,9 @@
     "Rain countdown for your location, a 3-hour rain graph, and more forecast details including air quality.",
     "Warnings now show nationwide and refresh every 3 minutes. Before, they only loaded when you moved the map.",
     "Saved layers and the satellite map now come back when you reopen the app, and warning areas stay filled over the satellite map.",
-    "Optional 2-hour radar loop in Settings."
+    "Optional 2-hour radar loop in Settings.",
+    "Temperature colors now fill the whole screen right away after you zoom or move.",
+    "The globe now shows moving satellite clouds from the last 6 hours. The old “Worldwide rain” layer is gone: it was a still daily picture up to two days old, not live rain.",
+    "Map pictures no longer wait behind radar tiles, which could leave holes in the satellite globe."
   ]
 }
