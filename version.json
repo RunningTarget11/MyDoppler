@@ -1,7 +1,7 @@
 {
-  "version": "1.5.3",
-  "sha": "ea00324",
-  "builtAt": "2026-12-21T16:23:02.317Z",
+  "version": "1.6.0",
+  "sha": "89abaa4",
+  "builtAt": "2026-12-22T04:25:47.697Z",
   "notes": [
     "Full-screen radar view: muted dark basemap, color strip, playback pill, and a bottom toolbar. Frames preload and cross-fade without blank steps.",
     "A center dot stays on the map, and the place name and forecast follow it after you pan.",
@@ -20,6 +20,17 @@
     "Worldwide rain: NASA satellite rain fills in the whole globe when zoomed out, including oceans. Turn it off under Layers.",
     "The radar no longer goes blank while switching between US NEXRAD and the global mosaic as you zoom.",
     "Warning areas: an eye button next to the alert pill hides or shows the colored outlines, and the Layers switch now really hides them.",
-    "Worldwide rain is softer and only shows on the zoomed-out globe, so it no longer covers the radar with big blocky color at state level."
+    "Worldwide rain is softer and only shows on the zoomed-out globe, so it no longer covers the radar with big blocky color at state level.",
+    "Startup splash is shorter: 3 seconds instead of 7.",
+    "Faster loading: more radar tiles are processed at once, more of the loop stays in memory, radar frames are saved between visits, and the app connects to the map and radar servers as it starts.",
+    "Future radar now shows the right time. The forecast frames were reading an older model run, so “+15 minutes” could be rain from over an hour ago.",
+    "Animated wind at ground level or jet stream, plus a temperature color map.",
+    "Any of the 150+ US radars, not only Beale and Sacramento, with search and closest-first.",
+    "New radar maps: composite, rain or snow, echo tops, and 1-hour and 24-hour rainfall.",
+    "New layers: lightning density, storm cells with projected paths, storm reports, severe outlook, mesoscale discussions, fronts, and aviation SIGMETs.",
+    "Rain countdown for your location, a 3-hour rain graph, and more forecast details including air quality.",
+    "Warnings now show nationwide and refresh every 3 minutes. Before, they only loaded when you moved the map.",
+    "Saved layers and the satellite map now come back when you reopen the app, and warning areas stay filled over the satellite map.",
+    "Optional 2-hour radar loop in Settings."
   ]
 }
