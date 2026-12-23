@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "sha": "d45d628",
-  "builtAt": "2026-12-22T05:31:14.702Z",
+  "version": "1.6.3",
+  "sha": "40b7e86",
+  "builtAt": "2026-12-23T06:19:32.866Z",
   "notes": [
     "Full-screen radar view: muted dark basemap, color strip, playback pill, and a bottom toolbar. Frames preload and cross-fade without blank steps.",
     "A center dot stays on the map, and the place name and forecast follow it after you pan.",
@@ -32,6 +32,7 @@
     "Optional 2-hour radar loop in Settings.",
     "Temperature colors now fill the whole screen right away after you zoom or move.",
     "The globe now shows moving satellite clouds from the last 6 hours. The old “Worldwide rain” layer is gone: it was a still daily picture up to two days old, not live rain.",
-    "Map pictures no longer wait behind radar tiles, which could leave holes in the satellite globe."
+    "Map pictures no longer wait behind radar tiles, which could leave holes in the satellite globe.",
+    "The newest radar picture shows right away, and the rest of the loop loads behind it in the order it plays."
   ]
 }
